@@ -1,10 +1,10 @@
  __pycache__/
-  *.pyc
-  .venv/
-  venv/
-  env/
-  .idea/
-  .vscode/
-  .env
-  .env.*
-  *.log
+ *.pyc
+ .venv/
+ venv/
+ env/
+ .idea/
+ .vscode/
+ .env
+ .env.*
+ *.log
